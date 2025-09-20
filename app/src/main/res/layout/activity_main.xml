@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="16dp">
+
+    <!-- HEAD -->
+    <ImageView
+        android:id="@+id/headimage"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:src="@drawable/head"
+        android:contentDescription="Image Head"
+        android:layout_marginBottom="24dp" /> <!-- espace sous la tête -->
+
+    <!-- ARMS + BODY -->
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:layout_marginBottom="24dp"> <!-- espace sous les bras + corps -->
+
+        <ImageView
+            android:id="@+id/hand1image"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@drawable/hand"
+            android:contentDescription="Left Hand"
+            android:layout_marginEnd="12dp" /> <!-- espacement entre main gauche et corps -->
+
+        <ImageView
+            android:id="@+id/bodyimage"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@drawable/body"
+            android:contentDescription="Body" />
+
+        <ImageView
+            android:id="@+id/hand2image"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@drawable/hand"
+            android:contentDescription="Right Hand"
+            android:layout_marginStart="12dp" /> <!-- espacement entre corps et main droite -->
+
+    </LinearLayout>
+
+    <!-- LEGS -->
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center">
+
+        <ImageView
+            android:id="@+id/legimage"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@drawable/leg"
+            android:contentDescription="Left Leg"
+            android:layout_marginEnd="12dp" /> <!-- espace entre jambes -->
+
+        <ImageView
+            android:id="@+id/leggimage"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@drawable/leg"
+            android:contentDescription="Right Leg" />
+
+    </LinearLayout>
+
+</LinearLayout>
